@@ -2,7 +2,7 @@
 
 **Aspiring Data Analyst** · Python · SQL · Power BI · Data Visualization
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/keerthanar-profile) [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/Keerthanaraghu22) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/raghukeerthana71) [![LeetCode](https://img.shields.io/badge/LeetCode-FDA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Keerthana_R_22)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-FF6B6B?style=flat&logo=googlechrome&logoColor=white)](https://keerthanaraghu22.github.io/Keerthana-R-Portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/keerthanar-profile) [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/Keerthanaraghu22) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/raghukeerthana71) [![LeetCode](https://img.shields.io/badge/LeetCode-FDA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Keerthana_R_22)
 
 > Turning raw data into clear, actionable insights.
 
@@ -48,9 +48,8 @@ Interactive Power BI report on sales trends, top products, regions & categories.
 
 ## 🌐 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/keerthanar-profile) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Keerthanaraghu22) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/raghukeerthana71) [![LeetCode](https://img.shields.io/badge/LeetCode-FDA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Keerthana_R_22)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-FF6B6B?style=flat&logo=googlechrome&logoColor=white)](https://keerthanaraghu22.github.io/Keerthana-R-Portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/keerthanar-profile) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Keerthanaraghu22) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/raghukeerthana71) [![LeetCode](https://img.shields.io/badge/LeetCode-FDA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Keerthana_R_22)
 
 ---
 
 ⚡ *Fun fact: I speak data in Kannada, English & Hindi!*
-```
