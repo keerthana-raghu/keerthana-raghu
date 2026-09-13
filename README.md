@@ -36,7 +36,7 @@ Interactive Power BI report on sales trends, top products, regions & categories.
 
 | # | Certification | Issuer | Year | Credential |
 |---|---|---|---|---|
-| 1 | Building Data Analyst AI Agent | Analytics Vidhya | 2025 | [LinkedIn](https://www.linkedin.com/posts/keerthana-r-ba2811376_learningjourney-dataanalytics-ai-activity-7419012683355779074--Hd8) |
+| 1 | Building Data Analyst AI Agent | Analytics Vidhya | 2025 | [LinkedIn](https://lnkd.in/p/gMnxUz79) |
 | 2 | Foundations: Data, Data, Everywhere | Google (Coursera) | 2026 | [Coursera](https://www.coursera.org/account/accomplishments/records/0T30IE4W2APM) |
 | 3 | Data Science | Simplilearn SkillUp | 2026 | [Simplilearn](https://simpli-web.app.link/e/zXSwfZMDy0b) |
 | 4 | Power BI for Beginners | Microsoft · Simplilearn SkillUp | 2026 | [Simplilearn](https://simpli-web.app.link/e/pjnlny7Dy0b) |
@@ -44,11 +44,11 @@ Interactive Power BI report on sales trends, top products, regions & categories.
 | 6 | SQL (Advanced) Certification | HackerRank | 2026 | [HackerRank](https://www.hackerrank.com/certificates/1c5efc4f5cb1) |
 | 7 | AI Fundamentals: Foundations for Understanding AI | IBM SkillsBuild (Credly) | 2026 | [Credly](https://www.credly.com/go/cAOM9hDe) |
 | 8 | Lifelong Professional Skills | IBM SkillsBuild (Credly) | 2026 | [Credly](https://www.credly.com/go/RySInce3) |
-| 9 | Data Analytics Job Simulation | Deloitte (Forage) | 2025 | [LinkedIn](https://www.linkedin.com/posts/keerthana-r-ba2811376_studentlife-dataanalytics-deloitte-activity-7418943007430828033-3j79) |
+| 9 | Data Analytics Job Simulation | Deloitte (Forage) | 2025 | [LinkedIn](https://lnkd.in/p/gPxzfezB) |
 
 ## 🌐 Connect
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-FF6B6B?style=flat&logo=googlechrome&logoColor=white)](https://keerthana-raghu.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keerthana-raghu/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/keerthana-raghu) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/raghukeerthana71) [![LeetCode](https://img.shields.io/badge/LeetCode-FDA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Keerthana_R_22)
+[![Portfolio](https://img.shields.io/badge/_Portfolio-Visit-FF6B6B?style=flat&logo=googlechrome&logoColor=white)](https://keerthana-raghu.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keerthana-raghu/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/keerthana-raghu) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/raghukeerthana71) [![LeetCode](https://img.shields.io/badge/LeetCode-FDA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Keerthana_R_22)
 
 ---
 
