@@ -2,7 +2,7 @@
 
 **Aspiring Data Analyst** · Python · SQL · Power BI · Data Visualization
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-FF6B6B?style=flat&logo=googlechrome&logoColor=white)](https://keerthana-raghu.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keerthana-raghu/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/keerthana-raghu) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/raghukeerthana71) [![LeetCode](https://img.shields.io/badge/LeetCode-FDA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Keerthana_R_22)
+[![Portfolio](https://img.shields.io/badge/_Portfolio-Visit-FF6B6B?style=flat&logo=googlechrome&logoColor=white)](https://keerthana-raghu.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keerthana-raghu/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/keerthana-raghu) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/raghukeerthana71) [![LeetCode](https://img.shields.io/badge/LeetCode-FDA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Keerthana_R_22)
 
 > Turning raw data into clear, actionable insights.
 
