@@ -8,12 +8,12 @@
 
 ---
 
-## 🔥 Trending Now
+## 🔥 Highlights
 
-- 🍫 Built an **Interactive Chocolate Sales Dashboard** (5,000+ records · 8 regions · 15 categories)
-- ⚡ Cut manual reporting time by **~40%** with Python + Power BI automation
-- 🎯 Reduced stakeholder time-to-insight by **~50%** via drill-through & dynamic filters
-- 💡 Completed **Deloitte Data Analytics Job Simulation** (+20% simulated KPI outcomes)
+- 🍫 Built an **Interactive Chocolate Sales Dashboard** using 5,000+ sales records across 6 regions and 3 product categories
+- ⚡ Cut manual reporting time by **about 40%** with Python and Power BI automation
+- 🎯 Added drill-through and dynamic filters to reduce stakeholder time-to-insight by **about 50%**
+- 💡 Completed the **Deloitte Data Analytics Job Simulation** with a 20% improvement in simulated KPI outcomes
 
 ## 🛠️ Tech Stack
 
@@ -22,24 +22,24 @@
 ## 🌟 Featured Project
 
 **[🍫 Interactive Chocolate Sales Dashboard](https://github.com/keerthana-raghu/Interactive-Chocolate-Sales-Dashboard-in-Power-BI)**  
-Interactive Power BI report on sales trends, top products, regions & categories.
+Interactive Power BI report for exploring sales trends, top products, regions, and categories.
 
 ## 💼 Experience
 
-- **Data Visualization Intern** — Cognifyz Technologies (Feb–Mar 2026)
+- **Data Visualization Intern** at Cognifyz Technologies (Feb–Mar 2026)
 
 ## 🎓 Education
 
-**B.E. Computer Science** — Cauvery Institute of Technology, Mandya (2023–2027)
+**B.E. Computer Science** at Cauvery Institute of Technology, Mandya (2023–2027)
 
 ## 🏅 Certifications
 
 | # | Certification | Issuer | Year | Credential |
 |---|---|---|---|---|
-| 1 | Building Data Analyst AI Agent | Analytics Vidhya | 2025 | [LinkedIn](https://lnkd.in/p/gMnxUz79) |
+| 1 | Building Data Analyst AI Agent | Analytics Vidhya | 2025 | [Certificate](https://courses.analyticsvidhya.com/certificates/ztvlkngfnn) |
 | 2 | Foundations: Data, Data, Everywhere | Google (Coursera) | 2026 | [Coursera](https://www.coursera.org/account/accomplishments/records/0T30IE4W2APM) |
-| 3 | Data Science | Simplilearn SkillUp | 2026 | [Simplilearn](https://simpli-web.app.link/e/zXSwfZMDy0b) |
-| 4 | Power BI for Beginners | Microsoft · Simplilearn SkillUp | 2026 | [Simplilearn](https://simpli-web.app.link/e/pjnlny7Dy0b) |
+| 3 | Introduction to Data Science | Simplilearn SkillUp | 2026 | [Simplilearn](https://simpli-web.app.link/e/zXSwfZMDy0b) |
+| 4 | Power BI for Beginners | Microsoft \| Simplilearn SkillUp | 2026 | [Simplilearn](https://simpli-web.app.link/e/pjnlny7Dy0b) |
 | 5 | Data Analyst Skill Certification | OneRoadmap | 2026 | [OneRoadmap](https://oneroadmap.io/skills/da/certificate/CERT-B97DE2AD) |
 | 6 | SQL (Advanced) Certification | HackerRank | 2026 | [HackerRank](https://www.hackerrank.com/certificates/1c5efc4f5cb1) |
 | 7 | AI Fundamentals: Foundations for Understanding AI | IBM SkillsBuild (Credly) | 2026 | [Credly](https://www.credly.com/go/cAOM9hDe) |
